@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="637" viewBox="0 0 1060 637" role="img" aria-labelledby="title description"><title id="title">02   Containers and trust boundaries</title><desc id="description">Two desktop surfaces use the backend. The proposed provider presents file entries. The backend owns both storage and cloud access.</desc><defs><marker id="end" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#496a80"/></marker></defs>
+<rect x="0" y="0" width="1060" height="637" rx="16" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="32" y="38" font-size="21" fill="#16314b" font-weight="700" text-anchor="start">02   Containers and trust boundaries</text>
+<rect x="32" y="67" width="996" height="351" rx="14" fill="#f3f7fa" stroke="#9cb1c2" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text font-family="DejaVu Sans, sans-serif" x="50" y="95" font-size="14" fill="#4b6376" font-weight="700" text-anchor="start">LINUX DESKTOP   /   PROPOSED RUNTIME</text>
+<rect x="57" y="114" width="282" height="108" rx="10" fill="#e2f5ee" stroke="#83c5b3" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="198.0" y="140" font-size="13" fill="#09695f" font-weight="700" text-anchor="middle">HOST PROCESS</text>
+<text font-family="DejaVu Sans, sans-serif" x="198.0" y="170" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Nemo + adapter</text>
+<text font-family="DejaVu Sans, sans-serif" x="198.0" y="196" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Menus and status</text>
+<rect x="389" y="114" width="282" height="108" rx="10" fill="#e9f1fb" stroke="#a9c5e1" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="140" font-size="13" fill="#225793" font-weight="700" text-anchor="middle">DESKTOP PROCESS</text>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="170" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">kDrive UI</text>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="196" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Opt-in and recovery</text>
+<rect x="721" y="114" width="282" height="108" rx="10" fill="#f0f4f8" stroke="#bfd0db" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="862.0" y="140" font-size="13" fill="#233e54" font-weight="700" text-anchor="middle">EXTERNAL APPLICATIONS</text>
+<text font-family="DejaVu Sans, sans-serif" x="862.0" y="170" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Other readers</text>
+<text font-family="DejaVu Sans, sans-serif" x="862.0" y="196" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">List, inspect or open</text>
+<rect x="57" y="289" width="614" height="108" rx="10" fill="#e9f1fb" stroke="#a9c5e1" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="364.0" y="315" font-size="13" fill="#225793" font-weight="700" text-anchor="middle">CLIENT SERVICE</text>
+<text font-family="DejaVu Sans, sans-serif" x="364.0" y="345" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">kDrive backend</text>
+<text font-family="DejaVu Sans, sans-serif" x="364.0" y="371" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Sync, scoped commands and recovery</text>
+<rect x="721" y="289" width="282" height="108" rx="10" fill="#fff4df" stroke="#e3bf84" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="862.0" y="315" font-size="13" fill="#925412" font-weight="700" text-anchor="middle">PROPOSED BOUNDARY</text>
+<text font-family="DejaVu Sans, sans-serif" x="862.0" y="345" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Linux provider</text>
+<text font-family="DejaVu Sans, sans-serif" x="862.0" y="371" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Logical filesystem view</text>
+<path d="M198 222 L198 289" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<rect x="130.0703125" y="241.5" width="135.859375" height="26" rx="5" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="198" y="260.5" font-size="15" fill="#496a80" font-weight="700" text-anchor="middle">Scoped intent</text>
+<path d="M530 222 L530 289" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<rect x="474.484375" y="241.5" width="111.03125" height="26" rx="5" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="530" y="260.5" font-size="15" fill="#496a80" font-weight="700" text-anchor="middle">Commands</text>
+<path d="M862 222 L862 289" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<rect x="823.1328125" y="241.5" width="77.734375" height="26" rx="5" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="862" y="260.5" font-size="15" fill="#496a80" font-weight="700" text-anchor="middle">File I/O</text>
+<path d="M721 342 L671 342" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<rect x="57" y="486" width="282" height="108" rx="10" fill="#f0f4f8" stroke="#bfd0db" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="198.0" y="512" font-size="13" fill="#233e54" font-weight="700" text-anchor="middle">EXTERNAL SERVICE</text>
+<text font-family="DejaVu Sans, sans-serif" x="198.0" y="542" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">kDrive cloud</text>
+<text font-family="DejaVu Sans, sans-serif" x="198.0" y="568" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Verified revisions</text>
+<rect x="389" y="486" width="282" height="108" rx="10" fill="#e2f5ee" stroke="#83c5b3" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="512" font-size="13" fill="#09695f" font-weight="700" text-anchor="middle">PRIVATE STORAGE</text>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="542" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">State and payloads</text>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="568" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Journal, staging and bytes</text>
+<path d="M198 397 L198 486" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<rect x="112.2421875" y="427.5" width="171.515625" height="26" rx="5" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="198" y="446.5" font-size="15" fill="#496a80" font-weight="700" text-anchor="middle">Existing client API</text>
+<path d="M530 397 L530 486" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<rect x="473.5078125" y="427.5" width="112.984375" height="26" rx="5" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="530" y="446.5" font-size="15" fill="#496a80" font-weight="700" text-anchor="middle">Owns state</text>
+<path d="M57 165 L16 165 L16 424 L862 424 L862 397" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)" stroke-dasharray="6 5"/>
+<rect x="759.2734375" y="440" width="159.453125" height="26" rx="5" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="839" y="459" font-size="15" fill="#496a80" font-weight="700" text-anchor="middle">Nemo file access</text>
+<text font-family="DejaVu Sans, sans-serif" x="32" y="615" font-size="15" fill="#4b6376" font-weight="400" text-anchor="start">C4  /  Level 2     •     Arrows show initiating calls. Provider hosting and transport are undecided.</text>
+</svg>

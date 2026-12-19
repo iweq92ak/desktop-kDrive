@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="556" viewBox="0 0 1060 556" role="img" aria-labelledby="title description"><title id="title">05   Deployment boundaries</title><desc id="description">The host loads a compatible Nemo extension. The desktop package owns synchronization. Local payloads and cloud revisions have separate lifecycles.</desc><defs><marker id="end" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#496a80"/></marker></defs>
+<rect x="0" y="0" width="1060" height="556" rx="16" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="32" y="38" font-size="21" fill="#16314b" font-weight="700" text-anchor="start">05   Deployment boundaries</text>
+<rect x="32" y="66" width="996" height="283" rx="14" fill="#f3f7fa" stroke="#9cb1c2" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text font-family="DejaVu Sans, sans-serif" x="50" y="94" font-size="14" fill="#4b6376" font-weight="700" text-anchor="start">DESKTOP SESSION   /   ORDINARY USER</text>
+<rect x="54" y="116" width="285" height="108" rx="10" fill="#e2f5ee" stroke="#83c5b3" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="196.5" y="142" font-size="13" fill="#09695f" font-weight="700" text-anchor="middle">HOST PACKAGE</text>
+<text font-family="DejaVu Sans, sans-serif" x="196.5" y="172" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Nemo adapter</text>
+<text font-family="DejaVu Sans, sans-serif" x="196.5" y="198" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Loaded by Nemo</text>
+<rect x="388" y="116" width="284" height="108" rx="10" fill="#e9f1fb" stroke="#a9c5e1" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="142" font-size="13" fill="#225793" font-weight="700" text-anchor="middle">DESKTOP BUNDLE</text>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="172" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Client and server</text>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="198" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Owns sync and identity</text>
+<rect x="721" y="116" width="285" height="108" rx="10" fill="#fff4df" stroke="#e3bf84" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="863.5" y="142" font-size="13" fill="#925412" font-weight="700" text-anchor="middle">HOSTING TBD</text>
+<text font-family="DejaVu Sans, sans-serif" x="863.5" y="172" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Storage provider</text>
+<text font-family="DejaVu Sans, sans-serif" x="863.5" y="198" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Exposes logical paths</text>
+<path d="M339 170 L388 170" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<path d="M672 170 L721 170" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<text font-family="DejaVu Sans, sans-serif" x="196" y="266" font-size="16" fill="#4b6376" font-weight="700" text-anchor="middle">Optional UI integration</text>
+<text font-family="DejaVu Sans, sans-serif" x="863" y="266" font-size="16" fill="#4b6376" font-weight="700" text-anchor="middle">Root health required</text>
+<rect x="137" y="392" width="349" height="108" rx="10" fill="#f0f4f8" stroke="#bfd0db" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="311.5" y="418" font-size="13" fill="#233e54" font-weight="700" text-anchor="middle">REMOTE BOUNDARY</text>
+<text font-family="DejaVu Sans, sans-serif" x="311.5" y="448" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">kDrive service</text>
+<text font-family="DejaVu Sans, sans-serif" x="311.5" y="474" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Object IDs, revisions and payloads</text>
+<rect x="583" y="392" width="349" height="108" rx="10" fill="#e2f5ee" stroke="#83c5b3" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="757.5" y="418" font-size="13" fill="#09695f" font-weight="700" text-anchor="middle">LOCAL BOUNDARY</text>
+<text font-family="DejaVu Sans, sans-serif" x="757.5" y="448" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Private user storage</text>
+<text font-family="DejaVu Sans, sans-serif" x="757.5" y="474" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Backing bytes and recovery state</text>
+<path d="M530 224 L530 310 L312 310 L312 392" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<rect x="261.640625" y="336" width="100.71875" height="26" rx="5" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="312" y="355" font-size="15" fill="#496a80" font-weight="700" text-anchor="middle">Client API</text>
+<path d="M530 310 L757 310 L757 392" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<rect x="682.15625" y="336" width="149.6875" height="26" rx="5" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="757" y="355" font-size="15" fill="#496a80" font-weight="700" text-anchor="middle">Scoped storage</text>
+<rect x="393" y="241" width="274" height="35" rx="10" fill="#f3f7fa" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="530" y="266" font-size="16" fill="#4b6376" font-weight="700" text-anchor="middle">Existing client lifecycle</text>
+<text font-family="DejaVu Sans, sans-serif" x="32" y="534" font-size="15" fill="#4b6376" font-weight="400" text-anchor="start">Deployment proposal     •     Provider packaging and process boundaries require review.</text>
+</svg>

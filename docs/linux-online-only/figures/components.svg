@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="625" viewBox="0 0 1060 625" role="img" aria-labelledby="title description"><title id="title">03   Backend components</title><desc id="description">A proposed policy gate validates intent, preserving identity across store, sync and provider boundaries.</desc><defs><marker id="end" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#496a80"/></marker></defs>
+<rect x="0" y="0" width="1060" height="625" rx="16" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="32" y="38" font-size="21" fill="#16314b" font-weight="700" text-anchor="start">03   Backend components</text>
+<rect x="32" y="68" width="996" height="495" rx="14" fill="#f3f7fa" stroke="#9cb1c2" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text font-family="DejaVu Sans, sans-serif" x="50" y="96" font-size="14" fill="#4b6376" font-weight="700" text-anchor="start">KDRIVE BACKEND   /   RESPONSIBILITIES</text>
+<rect x="57" y="117" width="287" height="108" rx="10" fill="#e2f5ee" stroke="#83c5b3" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="200.5" y="143" font-size="13" fill="#09695f" font-weight="700" text-anchor="middle">BOUNDARY</text>
+<text font-family="DejaVu Sans, sans-serif" x="200.5" y="173" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Command handler</text>
+<text font-family="DejaVu Sans, sans-serif" x="200.5" y="199" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Scope and request IDs</text>
+<rect x="386" y="117" width="288" height="108" rx="10" fill="#e2f5ee" stroke="#83c5b3" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="143" font-size="13" fill="#09695f" font-weight="700" text-anchor="middle">POLICY</text>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="173" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Safety checks</text>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="199" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Identity and revision</text>
+<rect x="716" y="117" width="287" height="108" rx="10" fill="#e9f1fb" stroke="#a9c5e1" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="859.5" y="143" font-size="13" fill="#225793" font-weight="700" text-anchor="middle">INTEGRATION</text>
+<text font-family="DejaVu Sans, sans-serif" x="859.5" y="173" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Sync engine</text>
+<text font-family="DejaVu Sans, sans-serif" x="859.5" y="199" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Conflicts and transfers</text>
+<path d="M344 171 L386 171" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<path d="M674 171 L716 171" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<rect x="57" y="319" width="287" height="108" rx="10" fill="#e2f5ee" stroke="#83c5b3" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="200.5" y="345" font-size="13" fill="#09695f" font-weight="700" text-anchor="middle">READ MODEL</text>
+<text font-family="DejaVu Sans, sans-serif" x="200.5" y="375" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Status snapshot</text>
+<text font-family="DejaVu Sans, sans-serif" x="200.5" y="401" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Batch status and reasons</text>
+<rect x="386" y="319" width="288" height="108" rx="10" fill="#fff4df" stroke="#e3bf84" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="345" font-size="13" fill="#925412" font-weight="700" text-anchor="middle">RECOVERY</text>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="375" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Transition journal</text>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="401" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Intent and reconciliation</text>
+<rect x="716" y="319" width="287" height="108" rx="10" fill="#fff4df" stroke="#e3bf84" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="859.5" y="345" font-size="13" fill="#925412" font-weight="700" text-anchor="middle">STORAGE BOUNDARY</text>
+<text font-family="DejaVu Sans, sans-serif" x="859.5" y="375" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Provider adapter</text>
+<text font-family="DejaVu Sans, sans-serif" x="859.5" y="401" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Access and local bytes</text>
+<path d="M200 225 L200 319" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<rect x="158.390625" y="258.0" width="83.21875" height="26" rx="5" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="200" y="277.0" font-size="15" fill="#496a80" font-weight="700" text-anchor="middle">Queries</text>
+<path d="M530 225 L530 319" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<rect x="458.90625" y="258.0" width="142.1875" height="26" rx="5" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="530" y="277.0" font-size="15" fill="#496a80" font-weight="700" text-anchor="middle">Records intent</text>
+<path d="M859 225 L859 319" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<rect x="790.59375" y="258.0" width="136.8125" height="26" rx="5" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="859" y="277.0" font-size="15" fill="#496a80" font-weight="700" text-anchor="middle">Checks health</text>
+<path d="M386 372 L344 372" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<path d="M674 372 L716 372" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<rect x="57" y="469" width="946" height="61" rx="10" fill="#16314b" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="530" y="506" font-size="17" fill="white" font-weight="700" text-anchor="middle">Before any rescan, reconcile unfinished operations and verify provider health.</text>
+<text font-family="DejaVu Sans, sans-serif" x="32" y="603" font-size="15" fill="#4b6376" font-weight="400" text-anchor="start">C4  /  Level 3     •     Green indicates proposed logic. Amber marks unresolved implementation boundaries.</text>
+</svg>

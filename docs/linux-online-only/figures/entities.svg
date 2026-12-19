@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="580" viewBox="0 0 1060 580" role="img" aria-labelledby="title description"><title id="title">06   Logical records</title><desc id="description">A sync scope contains nodes. Each node may have evidence or local content. Batches group operation records.</desc><defs><marker id="end" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#496a80"/></marker></defs>
+<rect x="0" y="0" width="1060" height="580" rx="16" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="32" y="38" font-size="21" fill="#16314b" font-weight="700" text-anchor="start">06   Logical records</text>
+<rect x="32" y="78" width="289" height="108" rx="10" fill="#e9f1fb" stroke="#a9c5e1" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="176.5" y="104" font-size="13" fill="#225793" font-weight="700" text-anchor="middle">SCOPE</text>
+<text font-family="DejaVu Sans, sans-serif" x="176.5" y="134" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Sync root</text>
+<text font-family="DejaVu Sans, sans-serif" x="176.5" y="160" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Account, drive and root</text>
+<rect x="385" y="78" width="290" height="108" rx="10" fill="#e2f5ee" stroke="#83c5b3" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="104" font-size="13" fill="#09695f" font-weight="700" text-anchor="middle">IDENTITY</text>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="134" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Logical node</text>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="160" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Parent, name and version</text>
+<rect x="739" y="78" width="289" height="108" rx="10" fill="#f0f4f8" stroke="#bfd0db" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="883.5" y="104" font-size="13" fill="#233e54" font-weight="700" text-anchor="middle">REMOTE EVIDENCE</text>
+<text font-family="DejaVu Sans, sans-serif" x="883.5" y="134" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Revision record</text>
+<text font-family="DejaVu Sans, sans-serif" x="883.5" y="160" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">ID, revision and proof</text>
+<path d="M321 132 L385 132" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<text font-family="DejaVu Sans, sans-serif" x="353" y="111" font-size="15" fill="#496a80" font-weight="700" text-anchor="middle">0..*</text>
+<path d="M675 132 L739 132" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<text font-family="DejaVu Sans, sans-serif" x="707" y="111" font-size="15" fill="#496a80" font-weight="700" text-anchor="middle">0..1</text>
+<rect x="32" y="296" width="289" height="108" rx="10" fill="#f0f4f8" stroke="#bfd0db" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="176.5" y="322" font-size="13" fill="#233e54" font-weight="700" text-anchor="middle">SELECTION</text>
+<text font-family="DejaVu Sans, sans-serif" x="176.5" y="352" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Batch</text>
+<text font-family="DejaVu Sans, sans-serif" x="176.5" y="378" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Member results</text>
+<rect x="385" y="296" width="290" height="108" rx="10" fill="#fff4df" stroke="#e3bf84" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="322" font-size="13" fill="#925412" font-weight="700" text-anchor="middle">INTENT</text>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="352" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Operation</text>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="378" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Phase and expected state</text>
+<rect x="739" y="296" width="289" height="108" rx="10" fill="#e2f5ee" stroke="#83c5b3" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="883.5" y="322" font-size="13" fill="#09695f" font-weight="700" text-anchor="middle">BACKING STORE</text>
+<text font-family="DejaVu Sans, sans-serif" x="883.5" y="352" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Local payload</text>
+<text font-family="DejaVu Sans, sans-serif" x="883.5" y="378" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Identity and generation</text>
+<path d="M321 350 L385 350" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<text font-family="DejaVu Sans, sans-serif" x="353" y="329" font-size="15" fill="#496a80" font-weight="700" text-anchor="middle">1..*</text>
+<path d="M530 186 L530 296" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<rect x="458.0703125" y="227.0" width="143.859375" height="26" rx="5" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="530" y="246.0" font-size="15" fill="#496a80" font-weight="700" text-anchor="middle">0..* operations</text>
+<path d="M609 186 L609 244 L883 244 L883 296" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<rect x="720.6015625" y="230" width="162.796875" height="26" rx="5" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="802" y="249" font-size="15" fill="#496a80" font-weight="700" text-anchor="middle">0..1 current copy</text>
+<rect x="32" y="445" width="996" height="64" rx="10" fill="#e2f5ee" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="530" y="484" font-size="17" fill="#09695f" font-weight="700" text-anchor="middle">Online only = a logical node with verified remote evidence and no resident payload.</text>
+<text font-family="DejaVu Sans, sans-serif" x="32" y="558" font-size="15" fill="#4b6376" font-weight="400" text-anchor="start">Conceptual cardinality in the direction of each arrow. Staged bytes are tracked by the operation.</text>
+</svg>

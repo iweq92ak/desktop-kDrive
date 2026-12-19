@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="510" viewBox="0 0 1060 510" role="img" aria-labelledby="title description"><title id="title">01   System context</title><desc id="description">The owner uses both the client and Nemo. Other readers only see the projected filesystem. The client owns remote sync.</desc><defs><marker id="end" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#496a80"/></marker></defs>
+<rect x="0" y="0" width="1060" height="510" rx="16" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="32" y="38" font-size="21" fill="#16314b" font-weight="700" text-anchor="start">01   System context</text>
+<rect x="342" y="65" width="376" height="108" rx="10" fill="#f0f4f8" stroke="#bfd0db" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="91" font-size="13" fill="#233e54" font-weight="700" text-anchor="middle">PERSON</text>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="121" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Archive owner</text>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="147" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Chooses release or restore</text>
+<rect x="32" y="248" width="275" height="108" rx="10" fill="#f0f4f8" stroke="#bfd0db" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="169.5" y="274" font-size="13" fill="#233e54" font-weight="700" text-anchor="middle">EXTERNAL APPLICATION</text>
+<text font-family="DejaVu Sans, sans-serif" x="169.5" y="304" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Nemo and readers</text>
+<text font-family="DejaVu Sans, sans-serif" x="169.5" y="330" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">List paths or request access</text>
+<rect x="391" y="248" width="278" height="108" rx="10" fill="#e9f1fb" stroke="#a9c5e1" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="274" font-size="13" fill="#225793" font-weight="700" text-anchor="middle">SYSTEM IN SCOPE</text>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="304" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">kDrive Desktop</text>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="330" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Owns logical availability</text>
+<rect x="753" y="248" width="275" height="108" rx="10" fill="#f0f4f8" stroke="#bfd0db" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="890.5" y="274" font-size="13" fill="#233e54" font-weight="700" text-anchor="middle">EXTERNAL SERVICE</text>
+<text font-family="DejaVu Sans, sans-serif" x="890.5" y="304" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">kDrive cloud</text>
+<text font-family="DejaVu Sans, sans-serif" x="890.5" y="330" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Stores objects and revisions</text>
+<path d="M530 173 L530 248" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<rect x="444.0625" y="196.5" width="171.875" height="26" rx="5" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="530" y="215.5" font-size="15" fill="#496a80" font-weight="700" text-anchor="middle">Chooses an action</text>
+<path d="M342 119 L169 119 L169 248" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<rect x="104.203125" y="187" width="129.59375" height="26" rx="5" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="169" y="206" font-size="15" fill="#496a80" font-weight="700" text-anchor="middle">Browses files</text>
+<path d="M307 302 L391 302" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<path d="M669 302 L753 302" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<text font-family="DejaVu Sans, sans-serif" x="349" y="281" font-size="14" fill="#496a80" font-weight="700" text-anchor="middle">Files</text>
+<text font-family="DejaVu Sans, sans-serif" x="711" y="281" font-size="14" fill="#496a80" font-weight="700" text-anchor="middle">API</text>
+<rect x="32" y="392" width="996" height="49" rx="10" fill="#e2f5ee" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="530" y="423" font-size="17" fill="#09695f" font-weight="700" text-anchor="middle">Release changes local residency. The remote object and its revision must survive.</text>
+<text font-family="DejaVu Sans, sans-serif" x="32" y="488" font-size="15" fill="#4b6376" font-weight="400" text-anchor="start">C4  /  Level 1     •     Proposed scope. External readers include previewers and indexers.</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="620" viewBox="0 0 1060 620" role="img" aria-labelledby="title description"><title id="title">07   Availability transitions</title><desc id="description">The ordinary cycle goes from dirty to verified to releasing to online to restoring and back to verified. A conflict at any point blocks progress.</desc><defs><marker id="end" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#496a80"/></marker></defs>
+<rect x="0" y="0" width="1060" height="620" rx="16" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="32" y="38" font-size="21" fill="#16314b" font-weight="700" text-anchor="start">07   Availability transitions</text>
+<rect x="46" y="75" width="260" height="108" rx="10" fill="#f0f4f8" stroke="#bfd0db" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="176.0" y="101" font-size="13" fill="#233e54" font-weight="700" text-anchor="middle">A</text>
+<text font-family="DejaVu Sans, sans-serif" x="176.0" y="131" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Local dirty</text>
+<text font-family="DejaVu Sans, sans-serif" x="176.0" y="157" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Keep bytes</text>
+<rect x="400" y="75" width="260" height="108" rx="10" fill="#e9f1fb" stroke="#a9c5e1" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="101" font-size="13" fill="#225793" font-weight="700" text-anchor="middle">B</text>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="131" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Local verified</text>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="157" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Check again on release</text>
+<rect x="754" y="75" width="260" height="108" rx="10" fill="#fff4df" stroke="#e3bf84" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="884.0" y="101" font-size="13" fill="#925412" font-weight="700" text-anchor="middle">C</text>
+<text font-family="DejaVu Sans, sans-serif" x="884.0" y="131" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Releasing</text>
+<text font-family="DejaVu Sans, sans-serif" x="884.0" y="157" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Persist intent first</text>
+<path d="M306 129 L400 129" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<text font-family="DejaVu Sans, sans-serif" x="353" y="112" font-size="15" fill="#496a80" font-weight="700" text-anchor="middle">Verify</text>
+<path d="M660 129 L754 129" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<text font-family="DejaVu Sans, sans-serif" x="707" y="112" font-size="15" fill="#496a80" font-weight="700" text-anchor="middle">Release</text>
+<path d="M530 183 L530 211 L176 211 L176 183" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<rect x="306.4921875" y="197" width="93.015625" height="26" rx="5" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="353" y="216" font-size="15" fill="#496a80" font-weight="700" text-anchor="middle">New edit</text>
+<rect x="754" y="288" width="260" height="108" rx="10" fill="#e2f5ee" stroke="#83c5b3" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="884.0" y="314" font-size="13" fill="#09695f" font-weight="700" text-anchor="middle">D</text>
+<text font-family="DejaVu Sans, sans-serif" x="884.0" y="344" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Online only</text>
+<text font-family="DejaVu Sans, sans-serif" x="884.0" y="370" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Logical entry remains</text>
+<rect x="400" y="288" width="260" height="108" rx="10" fill="#fff4df" stroke="#e3bf84" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="314" font-size="13" fill="#925412" font-weight="700" text-anchor="middle">E</text>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="344" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Restoring</text>
+<text font-family="DejaVu Sans, sans-serif" x="530.0" y="370" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Stage privately</text>
+<rect x="46" y="288" width="260" height="108" rx="10" fill="#fff0ec" stroke="#e29c91" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="176.0" y="314" font-size="13" fill="#9c383a" font-weight="700" text-anchor="middle">EXCEPTION</text>
+<text font-family="DejaVu Sans, sans-serif" x="176.0" y="344" font-size="20" fill="#16314b" font-weight="700" text-anchor="middle">Blocked</text>
+<text font-family="DejaVu Sans, sans-serif" x="176.0" y="370" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">Preserve evidence</text>
+<path d="M884 183 L884 288" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<rect x="817.3125" y="221.5" width="133.375" height="26" rx="5" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="884" y="240.5" font-size="15" fill="#496a80" font-weight="700" text-anchor="middle">Detach safely</text>
+<path d="M754 342 L660 342" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<text font-family="DejaVu Sans, sans-serif" x="707" y="325" font-size="15" fill="#496a80" font-weight="700" text-anchor="middle">Restore</text>
+<path d="M530 288 L530 183" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<rect x="444.1015625" y="237" width="171.796875" height="26" rx="5" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="530" y="256" font-size="15" fill="#496a80" font-weight="700" text-anchor="middle">Verify and publish</text>
+<path d="M400 342 L306 342" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)" stroke-dasharray="6 5"/>
+<text font-family="DejaVu Sans, sans-serif" x="353" y="325" font-size="15" fill="#496a80" font-weight="700" text-anchor="middle">Conflict</text>
+<rect x="46" y="444" width="968" height="105" rx="10" fill="#fff0ec" stroke="#e29c91" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="530" y="481" font-size="17" fill="#9c383a" font-weight="700" text-anchor="middle">From any state, uncertain identity or a failed provider stops unsafe work.</text>
+<text font-family="DejaVu Sans, sans-serif" x="530" y="516" font-size="17" fill="#233e54" font-weight="400" text-anchor="middle">Reconcile before resuming. An exclusion is a separate selection rule.</text>
+<text font-family="DejaVu Sans, sans-serif" x="32" y="598" font-size="15" fill="#4b6376" font-weight="400" text-anchor="start">Solid arrows show normal transitions. The dashed path is one possible interruption.</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="733" viewBox="0 0 1060 733" role="img" aria-labelledby="title description"><title id="title">04   Upload, release and explicit restore</title><desc id="description">Only upload creates a revision. Release validates remote evidence and changes local state. Explicit restore stages verified bytes.</desc><defs><marker id="end" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#496a80"/></marker></defs>
+<rect x="0" y="0" width="1060" height="733" rx="16" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="32" y="38" font-size="21" fill="#16314b" font-weight="700" text-anchor="start">04   Upload, release and explicit restore</text>
+<rect x="20" y="62" width="206" height="49" rx="10" fill="#f0f4f8" stroke="#bfd0db" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="123" y="93" font-size="18" fill="#233e54" font-weight="700" text-anchor="middle">User / UI</text>
+<path d="M123 111 L123 664" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="288" y="62" width="206" height="49" rx="10" fill="#e9f1fb" stroke="#a9c5e1" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="391" y="93" font-size="18" fill="#225793" font-weight="700" text-anchor="middle">Sync backend</text>
+<path d="M391 111 L391 664" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="554" y="62" width="206" height="49" rx="10" fill="#e2f5ee" stroke="#83c5b3" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="657" y="93" font-size="18" fill="#09695f" font-weight="700" text-anchor="middle">Local store</text>
+<path d="M657 111 L657 664" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="826" y="62" width="206" height="49" rx="10" fill="#f0f4f8" stroke="#bfd0db" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="929" y="93" font-size="18" fill="#233e54" font-weight="700" text-anchor="middle">Cloud service</text>
+<path d="M929 111 L929 664" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M123 160 L391 160" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<text font-family="DejaVu Sans, sans-serif" x="257.0" y="151" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">1  Copy local folder</text>
+<path d="M391 206 L929 206" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<rect x="424.0" y="177" width="472" height="24" rx="10" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="660.0" y="197" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">2  Upload a stable generation</text>
+<path d="M929 250 L391 250" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)" stroke-dasharray="6 5"/>
+<rect x="424.0" y="221" width="472" height="24" rx="10" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="660.0" y="241" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">3  Confirm object, revision and content</text>
+<path d="M123 300 L391 300" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<text font-family="DejaVu Sans, sans-serif" x="257.0" y="291" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">4  Free up space</text>
+<path d="M391 347 L929 347" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<rect x="424.0" y="318" width="472" height="24" rx="10" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="660.0" y="338" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">5  Recheck current evidence</text>
+<path d="M391 393 L657 393" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<text font-family="DejaVu Sans, sans-serif" x="524.0" y="384" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">6  Persist release intent</text>
+<path d="M391 438 L657 438" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<text font-family="DejaVu Sans, sans-serif" x="524.0" y="429" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">7  Safely detach bytes</text>
+<path d="M391 483 L123 483" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)" stroke-dasharray="6 5"/>
+<text font-family="DejaVu Sans, sans-serif" x="257.0" y="474" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">8  Show online state</text>
+<path d="M123 531 L391 531" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<text font-family="DejaVu Sans, sans-serif" x="257.0" y="522" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">9  Download now</text>
+<path d="M391 575 L929 575" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<rect x="424.0" y="546" width="472" height="24" rx="10" fill="#fbfcfe" stroke="none" stroke-width="1.5"/>
+<text font-family="DejaVu Sans, sans-serif" x="660.0" y="566" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">10  Fetch the intended revision</text>
+<path d="M391 619 L657 619" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)"/>
+<text font-family="DejaVu Sans, sans-serif" x="524.0" y="610" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">11  Verify and publish</text>
+<path d="M391 660 L123 660" stroke="#496a80" stroke-width="2" fill="none" stroke-linejoin="round" marker-end="url(#end)" stroke-dasharray="6 5"/>
+<text font-family="DejaVu Sans, sans-serif" x="257.0" y="651" font-size="16" fill="#233e54" font-weight="400" text-anchor="middle">12  Show local state</text>
+<text font-family="DejaVu Sans, sans-serif" x="32" y="711" font-size="15" fill="#4b6376" font-weight="400" text-anchor="start">Success path only. If any check fails, keep uncertain data and reconcile before retrying.</text>
+</svg>

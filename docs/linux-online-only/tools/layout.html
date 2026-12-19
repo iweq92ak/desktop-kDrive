@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="@@LANG@@">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>@@TITLE@@</title>
+<style>@@STYLE@@</style>
+</head>
+<body id="top">
+<header class="bar">
+<a class="brand" href="#top"><svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#115b57"/><g stroke-linejoin="round"><path d="M7 11h8l3 3h11v12H7z" fill="#87dfce"/><path d="M7 16h22l-3 10H7z" fill="#f3fffb"/><path d="M13 21h8" stroke="#136960" stroke-width="2" stroke-linecap="round"/></g></svg>kDrive <span>/ Linux</span></a>
+<div class="edition">@@EDITION@@</div>
+<button id="menu" aria-controls="sidebar" aria-expanded="false">☰ &nbsp;@@INDEX@@</button><button id="print">@@PRINT@@</button>
+</header>
+<div class="wrap">
+<aside id="sidebar"><div class="finder"><input type="search" aria-label="@@SEARCH@@" placeholder="@@SEARCH@@"></div>
+<nav aria-label="@@INDEX@@">@@MENU@@</nav><div id="noresults" hidden>@@NOTFOUND@@</div></aside>
+<main>
+@@CONTENT@@
+<footer><a href="#top">↑ @@TOP@@</a></footer>
+</main></div>
+<dialog id="zoom"><button id="close">@@CLOSE@@ ×</button><img id="zoom-preview" alt=""></dialog>
+<script>@@SCRIPT@@</script>
+</body></html>
